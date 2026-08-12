@@ -88,6 +88,16 @@ tracker.start_tracking()
 - ✅ Arch Linux
 - ✅ X11 and Wayland
 
+## Example
+
+```bash
+cd example && mkdir -p build && cd build
+cmake .. && make
+./bin/gazepoint_example
+```
+
+Tag: `v1.0.0`. See [TESTING.md](https://github.com/Tareq-Ghassan/FaceDetection-GazePoint/blob/main/TESTING.md).
+
 ## License
 
 MIT License
