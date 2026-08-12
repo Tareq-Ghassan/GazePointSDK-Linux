@@ -96,7 +96,7 @@ cmake .. && make
 ./bin/gazepoint_example
 ```
 
-Tag: `v1.0.0`. You cannot run this from macOS. Use an Ubuntu machine, a Linux VM (UTM), or CI for compile-only. See [TESTING.md](https://github.com/Tareq-Ghassan/FaceDetection-GazePoint/blob/main/TESTING.md#no-windows-or-linux-pc).
+Tag: `v1.0.0`. The public header has no `src/*.cpp` implementation in this repo yet. You cannot run this from macOS. See [TESTING.md](https://github.com/Tareq-Ghassan/FaceDetection-GazePoint/blob/main/TESTING.md#no-windows-or-linux-pc).
 
 ## License
 
